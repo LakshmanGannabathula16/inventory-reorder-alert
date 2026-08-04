@@ -1,0 +1,7 @@
+item_name,current_quantity,reorder_threshold
+Rice,50,40
+Sugar,20,30
+Oil,5,15
+Salt,25,20
+Milk,2,10
+Soap,0,15

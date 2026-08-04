@@ -1,0 +1,5 @@
+Item,Current,Threshold,Priority,Reorder
+Sugar,20,30,Low,20
+Oil,5,15,Low,20
+Milk,2,10,Critical,18
+Soap,0,15,Critical,25
